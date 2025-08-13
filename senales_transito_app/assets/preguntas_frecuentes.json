@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "Que significa un semáforo en rojo",
+    "respuesta": "Un semáforo en rojo indica que el vehículo debe detenerse completamente y no puede avanzar."
+  },
+  {
+    "pregunta": "Que significa un semáforo en amarillo",
+    "respuesta": "El semáforo en amarillo advierte que la luz cambiará a rojo. Debe prepararse para detenerse."
+  },
+  {
+    "pregunta": "Que significa un semáforo en verde",
+    "respuesta": "Puede avanzar si la vía está libre, respetando peatones y otros vehículos."
+  },
+  {
+    "pregunta": "Que es una señal de CEDA EL PASO",
+    "respuesta": "Indica que debe reducir la velocidad y permitir el paso a los vehículos que vienen por la vía principal."
+  },
+  {
+    "pregunta": "Que es una señal de STOP o PARE",
+    "respuesta": "Obliga al conductor a detenerse completamente y solo avanzar si es seguro hacerlo."
+  },
+  {
+    "pregunta": "Que indica una señal de cruce peatonal",
+    "respuesta": "Indica que debe ceder el paso a los peatones que cruzan por el paso peatonal."
+  },
+  {
+    "pregunta": "Que significa una señal de zona escolar",
+    "respuesta": "Debe reducir la velocidad y estar atento a niños cruzando la calle cerca de escuelas."
+  },
+  {
+    "pregunta": "Que significa una señal azul con una cruz blanca",
+    "respuesta": "Es una señal informativa que indica la presencia cercana de un hospital."
+  },
+  {
+    "pregunta": "Que significa una señal de prohibido girar a la izquierda",
+    "respuesta": "Indica que no está permitido girar a la izquierda en esa intersección."
+  },
+  {
+    "pregunta": "Que significa una señal de no estacionar",
+    "respuesta": "Está prohibido estacionar vehículos en el área donde se encuentra esta señal."
+  },
+  {
+    "pregunta": "Que pasa si no respeto una señal de transito",
+    "respuesta": "Puede recibir una multa, sanción o causar un accidente dependiendo del tipo de señal."
+  },
+  {
+    "pregunta": "Que multa hay por no respetar el paso peatonal",
+    "respuesta": "En Ecuador, no ceder el paso al peatón implica una multa de hasta el 10% del salario básico unificado."
+  },
+  {
+    "pregunta": "Puedo adelantar en una linea continua",
+    "respuesta": "No. Las líneas continuas indican que está prohibido adelantar."
+  },
+  {
+    "pregunta": "Cual es la velocidad maxima en zona urbana",
+    "respuesta": "En Ecuador, la velocidad máxima es de 50 km/h en zona urbana, salvo señalización diferente."
+  },
+  {
+    "pregunta": "Que significa una señal triangular con borde rojo",
+    "respuesta": "Son señales preventivas que advierten de un posible peligro."
+  },
+  {
+    "pregunta": "Que significa una señal circular con fondo rojo",
+    "respuesta": "Son señales reglamentarias que indican una prohibición o una obligación."
+  },
+  {
+    "pregunta": "Que significa una señal cuadrada azul",
+    "respuesta": "Son señales informativas que brindan orientación o servicios disponibles."
+  },
+  {
+    "pregunta": "Que hago si veo una señal de curva peligrosa",
+    "respuesta": "Debe reducir la velocidad y tomar la curva con precaución."
+  },
+  {
+    "pregunta": "Que hacer ante una señal de obra en la via",
+    "respuesta": "Reducir velocidad, seguir la señalización temporal y respetar a los trabajadores viales."
+  },
+  {
+    "pregunta": "Que significa una señal de doble sentido",
+    "respuesta": "Indica que la vía tiene circulación en ambos sentidos. Debe mantenerse a su derecha."
+  },
+  {
+    "pregunta": "Que significa una señal de ninos jugando",
+    "respuesta": "Debe reducir la velocidad y estar atento a la presencia de niños en la vía."
+  },
+  {
+    "pregunta": "Que significa una señal de ciclistas",
+    "respuesta": "Advertencia de que hay ciclistas en la vía. Debe respetar su espacio."
+  },
+  {
+    "pregunta": "Que significa una señal de animales en la via",
+    "respuesta": "Indica que pueden cruzar animales. Debe reducir velocidad y estar atento."
+  },
+  {
+    "pregunta": "Que debo hacer si hay una señal de desvio",
+    "respuesta": "Seguir la ruta indicada por la señal. Puede ser temporal por obras o accidentes."
+  },
+  {
+    "pregunta": "Cuando puedo usar luces altas",
+    "respuesta": "En carreteras con poca iluminación y sin tráfico en sentido contrario."
+  },
+  {
+    "pregunta": "Cuando debo usar luces intermitentes",
+    "respuesta": "Cuando se detiene por emergencia o se aproxima a un peligro inesperado."
+  },
+  {
+    "pregunta": "Que sancion hay por conducir ebrio",
+    "respuesta": "Puede ir desde multas, pérdida de puntos en la licencia y hasta cárcel según el grado de alcoholemia."
+  },
+  {
+    "pregunta": "Que pasa si uso el celular mientras conduzco",
+    "respuesta": "Es una infracción grave. Puede causar accidentes y tiene multa económica."
+  },
+  {
+    "pregunta": "Que debo hacer si se me pincha una llanta",
+    "respuesta": "Deténgase en un lugar seguro, coloque triángulos de seguridad y repare o cambie la llanta."
+  },
+  {
+    "pregunta": "Que documentos debo llevar al conducir",
+    "respuesta": "Licencia de conducir, matrícula del vehículo, SOAT o seguro, y cédula de identidad."
+  }
+]

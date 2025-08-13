@@ -1,0 +1,54 @@
+name: senales_transito_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  provider: ^6.1.1
+  flutter_svg: ^2.0.7
+  cupertino_icons: ^1.0.8
+  lucide_icons: ^0.257.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/icono_senal.png
+    - assets/senal_ceda.png
+    - assets/senal_hospital.png
+    - assets/senal_stop.png
+    - assets/senal_peatonal.png
+    - assets/senal_prohibido_girar_izq.png
+    - assets/senal_prohibido_girar_der.png
+    - assets/senal_no_parquear.png
+    - assets/senal_limite_velocidad.png
+    - assets/senal_curva.png
+    - assets/senal_reduccion_calzada.png
+    - assets/senal_trabajos_via.png
+    - assets/senal_no_bocina.png
+    - assets/senal_prohibido_adelantar.png
+    - assets/senal_escuela.png
+    - assets/senal_animales.png
+    - assets/senal_parqueadero.png
+    - assets/senal_gasolinera.png
+    - assets/senal_restaurante.png
+    - assets/senal_telefono.png
+    - assets/senal_solo_buses.png
+    - assets/senal_sentido_unico.png
+    - assets/senal_rotonda.png
+    - assets/senal_zona_escolar.png
+    - assets/senal_derrumbe.png
+    - assets/senal_semaforo.png
+    - assets/senal_baches.png
+    - assets/preguntas_frecuentes.json
